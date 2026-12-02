@@ -41,13 +41,13 @@ footer {
 }
 html {
     background-color: #151615;
-    color: #efe;
+    color: rgb(227, 227, 227);
     padding: 16px;
 }
 .link, .link:visited {
-    color: #efe;
+    color: rgb(235, 255, 53);
 }
 
 .link:hover {
-    color: rgb(230, 254, 16);
+    color: rgb(253, 252, 203);
 }
