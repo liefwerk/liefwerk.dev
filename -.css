@@ -9,7 +9,6 @@ body {
 section {
     margin-top: 24px;
 }
-
 section.or {
     color: rgb(222, 104, 167);
     font-size: 18px;
@@ -20,6 +19,17 @@ section.or a.link {
 section.or a.link:hover {
     color: #efe;
 }
+ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+ol {
+    padding-left: 24px;
+}
+ul li, ol li {
+    margin: 8px 0;
+}
+
 .aquarium {
     background: transparent;
     border: none;
@@ -33,7 +43,6 @@ p.credits {
     margin-top: .10rem;
     font-style: italic;
 }
-p.credits {}
 footer {
     font-size: 16px;
     justify-self: end;
@@ -51,7 +60,6 @@ html {
 .link:hover {
     color: rgb(253, 252, 203);
 }
-
 pre.salamandre {
     position: fixed;
     right: 16px;
