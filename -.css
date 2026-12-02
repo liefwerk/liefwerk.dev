@@ -1,3 +1,8 @@
+html {
+    background-color: #151615;
+    color: rgb(227, 227, 227);
+    padding: 16px 16px 0;
+}
 head, title { all: unset; font-style: italic; }
 body { 
     margin: 0; padding: 0;
@@ -47,11 +52,6 @@ footer {
     font-size: 16px;
     justify-self: end;
     font-style: italic;
-}
-html {
-    background-color: #151615;
-    color: rgb(227, 227, 227);
-    padding: 16px;
 }
 .link, .link:visited {
     color: rgb(235, 255, 53);
